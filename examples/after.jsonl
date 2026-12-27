@@ -1,0 +1,8 @@
+{"event": "start", "id": "8c5dfa695984", "parent": "", "name": "answer question", "kind": "agent", "at": 1767225606.8, "data": {"question": "Which kettle is cheapest?"}}
+{"event": "start", "id": "0c0c8cb783d1", "parent": "8c5dfa695984", "name": "chat", "kind": "llm", "at": 1767225606.8, "data": {"model": "small-model"}}
+{"event": "end", "id": "0c0c8cb783d1", "at": 1767225607.6, "error": "", "data": {"input_tokens": 900, "output_tokens": 60}}
+{"event": "start", "id": "4f8164d9836d", "parent": "8c5dfa695984", "name": "search", "kind": "tool", "at": 1767225607.6, "data": {"query": "kettle"}}
+{"event": "end", "id": "4f8164d9836d", "at": 1767225608.0, "error": "", "data": {"result": ["K-100", "K-200"]}}
+{"event": "start", "id": "c9d8302d79f0", "parent": "8c5dfa695984", "name": "chat", "kind": "llm", "at": 1767225608.0, "data": {"model": "large-model"}}
+{"event": "end", "id": "c9d8302d79f0", "at": 1767225611.1, "error": "", "data": {"input_tokens": 2700, "output_tokens": 240}}
+{"event": "end", "id": "8c5dfa695984", "at": 1767225611.1, "error": "", "data": {}}

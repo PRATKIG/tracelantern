@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tracelantern"
+version = "0.1.0"
+description = "Tracing for AI agents without a server: record model and tool calls to a JSONL file, view them as a tree or an HTML timeline, and compare runs by time, tokens and cost. Zero-dependency Python."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["llm-observability", "tracing", "ai-agents", "llmops", "debugging", "token-usage", "monitoring", "cost-tracking", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/tracelantern"
+
+[project.scripts]
+tracelantern = "tracelantern.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
